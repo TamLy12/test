@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+        td{
+            text-align: center;
+        }
+        tfoot td{
+            text-align: right;
+        
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <table border="1" width="50%" >
+
+            <!--Colgroup-->
+            <colgroup>
+                <col span="5" bgcolor="blue"/>
+            </colgroup>
+            <thead bgcolor="red">
+                <!--Header row1-->
+                <tr>
+                    <th rowspan="2">Name</th>
+                    <th rowspan="2">ID</th>
+                    <th colspan="2">Membership data</th>
+                    <th rowspan="2">Balance</th>
+
+                    <!--Header row 2-->
+                </tr>
+                <tr>
+                    <th>joined</th>
+                    <th>Canceled</th>
+                </tr>
+            </thead>
+            <tbody >
+                <tr>
+                    <td>Tam ly</td>
+                    <td>101</td>
+                    <td> 12/12/2025</td>
+                    <td>12/12/2026</td>
+                    <td>1000$</td>
+                   
+                </tr>
+                <tr>
+                     <td>mira</td>
+                    <td>102</td>
+                    <td> 11/12/2025</td>
+                    <td>11/12/2026</td>
+                    <td>1000$</td>
+                </tr>
+                <tr>
+                     <td>Lyra</td>
+                    <td>103</td>
+                    <td> 13/12/2025</td>
+                    <td>13/12/2026</td>
+                    <td>1000$</td>
+                </tr>
+
+            </tbody>
+            <tfoot bgcolor="pink">
+                <tr>
+                    <td colspan="4">Total balance</td>
+                    <td>9000</td>
+                </tr>
+            </tfoot>
+
+        </table>
+    </main>
+</body>
+</html>

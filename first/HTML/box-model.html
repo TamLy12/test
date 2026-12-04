@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <!--internal style-->
+    <style>
+        .facebook{
+            color: white;
+            font-size: 200px;
+        }
+        .box{
+            width: 100%;
+            height: 100px;
+            background-color: lightblue;
+            margin-bottom: 30px;
+            background: linear-gradient(to right, pink, red);
+        }
+        *{
+            margin: 0;
+            box-sizing: border-box; 
+        }
+        h1{
+            color: aliceblue;
+        }
+
+        .image-container{
+            background-image: url("https://www.tripsavvy.com/thmb/ja2r78FgZoe6VfyZDlx8s1lKqxs=/2121x1414/filters:no_upscale():max_bytes(150000):strip_icc()/riverside_getty-5970a713685fbe00118a53ad.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height:1000px;
+        }
+        button{
+            color: blue;
+            border-radius: 30px;
+            padding: 10px 15px;
+            size: 20px;
+
+        }
+    
+        
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="image-container">
+     <h1>
+        welcome to our meetting
+     </h1>
+     <button>
+        <a href="/pictur/Muslim graduation.gif">picture</a>
+
+     </button>
+     <br>
+     <a class="facebook" href="https://www.facebook.com/" target="_blank">facebook</a>
+     
+        </div>
+        <div class="box box1">item 1</div>
+        <div class="box box2">item 2</div>
+       
+    </main>
+</body>
+</html>

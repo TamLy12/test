@@ -1,0 +1,25 @@
+table{
+   border-collapse: collapse;
+   width: 30%;
+   height: 200px;
+   
+   
+}
+thead{
+    background-color: blue;
+}
+thead  th:hover{
+    background-color: red;
+    color: white;
+}
+
+tbody tr :hover{
+    background-color: rgba(0, 0, 255, 0.252);
+
+}
+tbody tr:nth-child(even){
+    background-color: blueviolet;
+}
+th , tr{
+    font-size: 50px;
+}
